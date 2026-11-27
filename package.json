@@ -1,0 +1,39 @@
+{
+  "name": "lavasa-connect",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "predev": "node scripts/prepare-map-worker.mjs",
+    "dev": "node scripts/dev.mjs",
+    "prebuild": "node scripts/prepare-map-worker.mjs",
+    "build": "next build",
+    "start": "next start",
+    "check": "tsc --noEmit",
+    "seed": "node scripts/seed.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource/noto-sans-devanagari": "^5.3.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "lucide-react": "^1.82.0",
+    "maplibre-gl": "^6.19.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
